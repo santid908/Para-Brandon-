@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="fondo-animado"></div>
+
+    <div class="contenedor-principal">
+        <div class="bloque-texto">
+            <h2 class="instrucciones">¡Pica el corazón para llenarlo! ❤️</h2>
+        </div>
+        
+        <div class="bloque-corazon">
+            <div class="contenedor-corazon-svg" id="mainHeart">
+                <svg viewBox="0 0 32 29.6" class="corazon-svg">
+                    <defs>
+                        <mask id="corazon-mask">
+                            <path fill="white" d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                            c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                        </mask>
+                    </defs>
+                    <path class="fondo-corazon" d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                    c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" fill="white"/>
+                    <rect id="fill" x="0" y="30" width="32" height="30" fill="#ff4d6d" mask="url(#corazon-mask)" />
+                    <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                    c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" fill="none" stroke="#ff4d6d" stroke-width="0.8"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="bloque-imagenes">
+            <div class="escena-imagenes" id="escena">
+                <div class="mitad" id="pj-izquierda"><img src="usagi.png" alt="P1"></div>
+                <div class="mitad" id="pj-derecha"><img src="hachiware.png" alt="P2"></div>
+            </div>
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <h2>¡Te Amo! 💖</h2>
+                <div class="carta">
+                    <p>Holaa, te quise hacer este regalo por los más de 4 meses que llevamos conociéndonos y quiero agradecerte por siempre escucharme y estar para mí, siempre me alegras el día no importa que. A veces me siento solo pero cuando hablo contigo todas esas emociones se van y te agradezco mucho, yo también siempre voy a estar para ti, si necesitas hablar de cualquier cosa aquí estoy en serio te agradezco mucho tu compañía</p>
+                    <p>Sé que estos días casi no hemos jugado o hablado por dormirme temprano pero me alegra mucho compartir una parte de mi día contigo, espero que nunca dejemos de hablar o a ver si no te aburres de mi JSJS pero bueno recuerda que siempre voy a estar para ti. Te quiero muchooo Brandon y gracias por aparecer en mi vida ese 2 de diciembre 🫶🏼💖</p>
+                </div>
+                <hr class="divisor-carta">
+                <div class="seccion-musica">
+                    <h3 class="song-title">Amado Mío</h3>
+                    <p class="song-artist">Mon Laferte</p>
+                    <div class="album-cover">
+                        <img src="portada.jpeg" alt="Portada">
+                    </div>
+                    <div class="reproductor">
+                        <button id="btnPlay" class="btn-play">
+                            <svg viewBox="0 0 24 24"><path d="M8,5.14V19.14L19,12.14L8,5.14Z" /></svg>
+                        </button>
+                        <div class="barra-tiempo-contenedor">
+                            <span id="tiempoActual" class="tiempo">0:00</span>
+                            <div class="progreso-fondo" id="barraProgreso">
+                                <div class="progreso-lleno" id="progresoLleno"></div>
+                            </div>
+                            <span id="tiempoTotal" class="tiempo">0:00</span>
+                        </div>
+                    </div>
+                </div>
+                <audio id="musica" src="amado mio.mp3" preload="metadata"></audio>
+                <button class="btn-cerrar" onclick="cerrarModal()">Para siempre ❤️</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
